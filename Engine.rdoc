@@ -1,4 +1,4 @@
-### Engine code layout ###
+== Engine code layout
 
 The engine is compound of a few different modules, each of them encapsulates a different group of related, interconected systems.
 The basic structure is:
